@@ -1,7 +1,0 @@
-@import 'node_modules/@syncfusion/ej2-tailwind3-theme/styles/workflow-designer/index.css';
-.step-card { display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; height: 100%; box-sizing: border-box; border-radius: 6px; background: #ffffff; border: 1px solid #d1d1d1; }
-.step-card small { color: #616161; }
-.step-running { border-color: #0f6cbd; background: #ebf3fc; }
-.step-completed { border-color: #107c10; background: #f1faf1; }
-.step-failed { border-color: #c50f1f; background: #fdf3f4; }
-.step-card.is-selected { border: 2px solid #0f6cbd; }
